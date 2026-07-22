@@ -1,0 +1,459 @@
+/* =========================================================
+   Vetic — Inner pages stylesheet
+   Reuses tokens/colors from style.css. Urbanist font.
+   ========================================================= */
+
+:root {
+    --vetic-purple: #6c4ee3;
+    --vetic-blue: #3ea0ef;
+    --vetic-yellow: #ffc542;
+    --vetic-orange: #ff6b3d;
+    --vetic-green: #4bcf8a;
+    --vetic-red: #ff5b7f;
+    --vetic-dark: #101828;
+    --vetic-muted: #6a7280;
+    --vetic-soft: #f6f4ff;
+}
+
+body {
+    font-family: 'Urbanist', sans-serif;
+    color: var(--vetic-dark);
+}
+
+/* -------- Inner page hero -------- */
+.page-hero {
+    padding: 60px 0 40px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.page-hero .hero-badge {
+    margin: 0 auto 20px;
+}
+
+.page-hero h1 {
+    font-weight: 600;
+    font-size: 3.75rem;
+    line-height: 1.2;
+    max-width: 820px;
+    margin: 0 auto 18px;
+}
+
+.page-hero p {
+    max-width: 640px;
+    margin: 0 auto;
+    color: var(--vetic-muted);
+    font-size: 1.05rem;
+}
+
+.page-hero .paw {
+    position: absolute;
+    opacity: .8;
+    width: 42px;
+}
+
+.page-hero .paw.p1 {
+    top: 20%;
+    left: 8%;
+}
+
+.page-hero .paw.p2 {
+    top: 30%;
+    right: 8%;
+}
+
+.page-hero .paw.p3 {
+    bottom: 10%;
+    left: 15%;
+}
+
+.page-hero .paw.p4 {
+    bottom: 20%;
+    right: 12%;
+}
+
+/* -------- Generic section -------- */
+.page-section {
+    padding: 60px 0;
+}
+
+.page-section .section-title {
+    font-weight: 800;
+    font-size: clamp(1.6rem, 2.6vw, 2.4rem);
+    margin-bottom: 12px;
+}
+
+.page-section .section-sub {
+    color: var(--vetic-muted);
+    max-width: 640px;
+    margin: 0 auto 40px;
+    padding-bottom: 25px;
+}
+
+/* -------- Product cards -------- */
+.product-card {
+    background: #fff;
+    border: 1px solid #eef0f4;
+    border-radius: 24px;
+    padding: 24px;
+    height: 100%;
+    transition: transform .25s ease, box-shadow .25s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 18px 40px rgba(16, 24, 40, .08);
+}
+
+.product-card .product-img {
+    background: var(--vetic-soft);
+    border-radius: 18px;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    aspect-ratio: 1/1;
+    margin-bottom: 18px;
+    height: 325px;
+    overflow: hidden;
+
+}
+
+.product-card .product-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.product-card.blue .product-img {
+    background: #e8f4ff;
+}
+
+.product-card.yellow .product-img {
+    background: #fff5db;
+}
+
+.product-card.orange .product-img {
+    background: #ffe8de;
+}
+
+.product-card.green .product-img {
+    background: #dff6ea;
+}
+
+.product-card h5 {
+    font-weight: 700;
+    margin-bottom: 6px;
+}
+
+.product-card .price {
+    font-weight: 600;
+    /* color: var(--vetic-purple); */
+    font-size: 1.15rem;
+    margin-bottom: 12px;
+    display: block;
+}
+
+.product-card .buy-now {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: var(--vetic-dark);
+    color: #fff;
+    padding: 10px 18px;
+    border-radius: 999px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: .9rem;
+}
+
+.product-card .buy-now:hover {
+    transform: scale(0.96);
+    opacity: 0.9;
+}
+
+/* -------- Blog cards -------- */
+.blog-card {
+    background: #fff;
+    border-radius: 24px;
+    overflow: hidden;
+    border: 1px solid #eef0f4;
+    height: 100%;
+    transition: transform .25s ease, box-shadow .25s ease;
+}
+
+.blog-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 18px 40px rgba(16, 24, 40, .08);
+}
+
+.blog-card .blog-thumb {
+    height: 280px;
+    overflow: hidden;
+    padding: 0;
+}
+
+.blog-card .blog-thumb.purple {
+    background: #efeaff;
+}
+
+.blog-card .blog-thumb.blue {
+    background: #e8f4ff;
+}
+
+.blog-card .blog-thumb.yellow {
+    background: #fff5db;
+}
+
+.blog-card .blog-thumb.orange {
+    background: #ffe8de;
+}
+
+.blog-card .blog-thumb.green {
+    background: #dff6ea;
+}
+
+.blog-card .blog-thumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.blog-card .blog-body {
+    padding: 22px 24px 26px;
+}
+
+.blog-card .blog-meta {
+    display: flex;
+    gap: 14px;
+    color: var(--vetic-muted);
+    font-size: .85rem;
+    margin-bottom: 8px;
+}
+
+.blog-card h5 {
+    font-weight: 700;
+    margin-bottom: 10px;
+    line-height: 1.35;
+}
+
+.blog-card p {
+    color: var(--vetic-muted);
+    margin-bottom: 14px;
+    font-size: .95rem;
+}
+
+.blog-card .read-more {
+    color: var(--vetic-purple);
+    font-weight: 600;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+
+/* -------- Team cards -------- */
+.team-card {
+    background: #fff;
+    border-radius: 24px;
+    padding: 24px;
+    text-align: center;
+    border: 1px solid #eef0f4;
+    height: 100%;
+    transition: transform .25s ease, box-shadow .25s ease;
+}
+
+.team-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 18px 40px rgba(16, 24, 40, .08);
+}
+
+.team-card .team-img {
+    border-radius: 20px;
+    overflow: hidden;
+    margin-bottom: 18px;
+    aspect-ratio: 1/1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.team-card.purple .team-img {
+    background: #efeaff;
+}
+
+.team-card.blue .team-img {
+    background: #e8f4ff;
+}
+
+.team-card.yellow .team-img {
+    background: #fff5db;
+}
+
+.team-card.orange .team-img {
+    background: #ffe8de;
+}
+
+.team-card h5 {
+    font-weight: 700;
+    margin-bottom: 4px;
+}
+
+.team-card span {
+    color: var(--vetic-muted);
+    font-size: .95rem;
+}
+
+/* -------- Value cards (About) -------- */
+.value-card {
+    background: #fff;
+    border-radius: 24px;
+    padding: 28px;
+    height: 100%;
+    border: 1px solid #eef0f4;
+}
+
+.value-card .paw-icon {
+    width: 56px;
+    height: 56px;
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 16px;
+}
+
+.value-card .paw-icon.yellow {
+    border-radius: 50px;
+}
+
+.value-card .paw-icon.blue {
+    border-radius: 50px;
+}
+
+.value-card .paw-icon.orange {
+    border-radius: 50px;
+}
+
+.value-card .paw-icon.green {
+    border-radius: 50px;
+}
+
+.value-card .paw-icon img {
+    width: 65px;
+}
+
+.value-card h4 {
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.value-card p {
+    color: var(--vetic-muted);
+    margin: 0;
+}
+
+/* -------- Contact -------- */
+.contact-grid {
+    background: #fff;
+    border-radius: 28px;
+    border: 1px solid #eef0f4;
+    padding: 40px;
+}
+
+.contact-info-card {
+    display: flex;
+    gap: 14px;
+    padding: 18px 0;
+    border-bottom: 1px dashed #e6e8ee;
+}
+
+.contact-info-card:last-child {
+    border-bottom: 0;
+}
+
+.contact-info-card .ci-icon {
+    width: 46px;
+    height: 46px;
+    background: var(--vetic-soft);
+    color: var(--vetic-purple);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+    flex-shrink: 0;
+}
+
+.contact-info-card h6 {
+    font-weight: 700;
+    margin-bottom: 2px;
+}
+
+.contact-info-card p {
+    color: var(--vetic-muted);
+    margin: 0;
+    font-size: .95rem;
+}
+
+.contact-form label {
+    font-weight: 600;
+    font-size: .9rem;
+    margin-bottom: 6px;
+}
+
+.contact-form .form-control {
+    border-radius: 14px;
+    border: 1px solid #e6e8ee;
+    padding: 12px 16px;
+    font-family: 'Urbanist', sans-serif;
+}
+
+.contact-form .form-control:focus {
+    border-color: var(--vetic-purple);
+    box-shadow: 0 0 0 4px rgba(108, 78, 227, .12);
+}
+
+.contact-form .submit-btn {
+    background: var(--vetic-dark);
+    color: #fff;
+    border: 0;
+    padding: 14px 28px;
+    border-radius: 999px;
+    font-weight: 700;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.contact-form .submit-btn:hover {
+    background: var(--vetic-purple);
+}
+
+/* Active nav link */
+.vetic-navbar .nav-link.active {
+    color: black !important;
+    font-weight: 700;
+}
+
+@media (max-width: 768px) {
+    .contact-grid {
+        padding: 24px;
+    }
+
+    .page-hero {
+        padding: 40px 0 20px;
+    }
+}
+
+.section-badge1-about{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+    width: 100px;
+}
