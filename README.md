@@ -1,29 +1,47 @@
 
-# Vetic — Pet Wellness Website
+# Vetic — Pet Wellness & Veterinary Care
 
-A responsive frontend website inspired by Vetic, built using HTML, CSS, and JavaScript.
+A modern, responsive pet wellness and veterinary care website built using HTML, CSS, and JavaScript.
+
+## Overview
+
+Vetic is a pet healthcare website designed to provide pet owners with easy access to veterinary services, wellness programs, grooming solutions, vaccinations, and pet products. The website delivers a clean, user-friendly experience focused on pet health and well-being.
 
 ## Features
-
-* Responsive design
-* Modern user interface
-* Pet healthcare services section
-* Vaccination information
-* Grooming services
-* Appointment booking UI
+* Responsive modern design
+* Hero section with call-to-action
+* Veterinary services showcase
+* Preventative care information
+* Vaccination services
+* Surgical care section
+* Appointment booking flow
+* Pet product catalog
+* About section
+* Team member profiles
+* Customer testimonials
+* Contact information
 * Mobile-friendly layout
-
+  
 ## Technologies Used
-
 * HTML5
 * CSS3
-* JavaScript (ES6)
+* JavaScript
+  
+## Pages & Sections
+* Home
+* Products
+* Services
+* Blog
+* About
+* Contact Us
+* Team
+* Testimonials
+
 
 ## Installation
-
-1. Clone the repository
-2. Open `index.html` in your browser
-
+* Clone the repository
+* Open index.html in your browser
+  
 ## Author
 
-Developed as a frontend web project showcasing responsive web design and modern UI development.
+Frontend web project developed for showcasing modern veterinary and pet wellness website design.
